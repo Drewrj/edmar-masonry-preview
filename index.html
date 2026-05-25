@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EDMAR Corporation | Masonry & Tuckpointing | Chicago, Illinois</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   V4 CONTRACTOR PREVIEW — Photo-Forward / Electria Design Language
+   ─────────────────────────────────────────────────────────────
+   EDMAR Corporation — Masonry & Tuckpointing — Chicago, IL
+   ═══════════════════════════════════════════════════════════════ */
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;color:#64748b;background:#fff;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;line-height:1.6;font-size:16px;overflow-x:hidden}
+::selection{background:var(--accent);color:var(--accent-text)}
+img{display:block;max-width:100%}
+
+:root{
+  --brand-dark:#1c2a36;
+  --brand-dark-rgb:28,42,54;
+  --brand-mid:#253847;
+  --accent:#c4502a;
+  --accent-hover:#a8421f;
+  --accent-text:#ffffff;
+  --accent-rgb:196,80,42;
+  --gray-50:#f8fafc;--gray-100:#f1f5f9;--gray-200:#e2e8f0;
+  --gray-400:#94a3b8;--gray-500:#64748b;--gray-600:#475569;
+  --gray-700:#334155;--gray-800:#1e293b;--gray-900:#0f172a;
+}
+
+.container{max-width:1280px;margin:0 auto;padding:0 24px}
+.heading{font-family:'Space Grotesk',sans-serif;font-weight:600;letter-spacing:-0.025em;line-height:1.15}
+
+/* ─── Section Label Pattern ─── */
+.sec-label{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.sec-label .dash{width:32px;height:1px;background:var(--accent)}
+.sec-label span{font-size:12px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);font-family:'Inter',sans-serif}
+.sec-title{font-size:clamp(28px,4vw,40px);text-transform:uppercase}
+.sec-title-dark{color:var(--gray-900)}
+.sec-title-light{color:#fff}
+.sec-desc{font-size:16px;color:var(--gray-500);line-height:1.625;max-width:448px}
+
+/* ─── Top Bar ─── */
+.top-bar{background:#fff;border-bottom:1px solid var(--gray-100);padding:12px 0}
+.top-bar .container{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:500;color:var(--gray-500)}
+.top-bar-social{display:flex;gap:12px}
+.top-bar-social a{color:var(--gray-400);transition:color 0.2s;text-decoration:none}
+.top-bar-social a:hover{color:var(--brand-dark)}
+.top-bar-social a svg{width:16px;height:16px}
+.top-bar-right{display:flex;align-items:center;gap:24px}
+.top-bar-right svg{width:16px;height:16px;color:var(--accent);flex-shrink:0}
+.top-bar-right span{display:flex;align-items:center;gap:8px}
+
+/* ─── Navigation ─── */
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.85);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--gray-100)}
+.nav-inner{max-width:1280px;margin:0 auto;padding:0 24px;height:80px;display:flex;justify-content:space-between;align-items:center}
+.nav-logo{display:flex;align-items:center;gap:8px;text-decoration:none}
+.nav-logo img{height:48px;width:auto}
+.nav-logo-text{font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;letter-spacing:-0.025em;color:var(--brand-dark)}
+.nav-links{display:flex;align-items:center;gap:32px}
+.nav-links a{color:var(--gray-600);text-decoration:none;font-size:14px;font-weight:500;transition:color 0.2s}
+.nav-links a:hover{color:var(--brand-dark)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;border-radius:100px;font-size:14px;font-weight:600;text-decoration:none;border:none;cursor:pointer;transition:all 0.2s;font-family:'Inter',sans-serif}
+.btn-accent{background:var(--accent);color:var(--accent-text)}
+.btn-accent:hover{background:var(--accent-hover)}
+.btn-ghost{background:transparent;border:1px solid var(--gray-700);color:#fff}
+.btn-ghost:hover{border-color:var(--gray-500)}
+.btn-sm{padding:12px 24px;font-size:13px}
+.btn svg{width:16px;height:16px}
+.btn .btn-icon-circle{background:#fff;padding:4px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.btn .btn-icon-circle svg{width:12px;height:12px;color:var(--brand-dark)}
+
+/* ─── Hero ─── */
+.hero{background:var(--brand-dark);padding:80px 0 128px;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:'';position:absolute;top:0;bottom:0;width:128px;opacity:0.1;background-image:radial-gradient(var(--gray-500) 1px,transparent 1px);background-size:20px 20px;pointer-events:none}
+.hero::before{left:0}
+.hero::after{right:0}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;position:relative;z-index:1}
+.hero-text h1{font-size:clamp(32px,5vw,60px);color:#fff;text-transform:uppercase;margin-bottom:24px}
+.hero-text p{font-size:18px;color:var(--gray-400);max-width:512px;line-height:1.625;margin-bottom:40px}
+.hero-buttons{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:64px}
+.hero-social-proof{display:grid;grid-template-columns:1fr 1fr;gap:32px;border-top:1px solid var(--gray-800);padding-top:32px}
+.mini-testimonial{display:flex;flex-direction:column;gap:8px}
+.mini-testimonial .stars{display:flex;gap:2px;color:var(--accent);margin-bottom:0}
+.mini-testimonial .stars svg{width:12px;height:12px;color:#fbbf24}
+.mini-testimonial .quote{font-size:13px;color:var(--gray-400);line-height:1.5;font-style:italic}
+.mini-testimonial h4{font-size:13px;font-weight:500;color:var(--gray-500)}
+.hero-photo-wrap{position:relative}
+.hero-photo-shadow{position:absolute;inset:0;background:var(--accent);opacity:0.1;border-radius:1.5rem;transform:translate(16px,16px)}
+.hero-photo{position:relative;border-radius:1.5rem;overflow:hidden;height:600px;border:1px solid var(--gray-800)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo-gradient{position:absolute;inset:0;background:linear-gradient(to top,rgba(var(--brand-dark-rgb),0.8),transparent 50%)}
+
+/* ─── Photo Service Cards ─── */
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.photo-card{position:relative;border-radius:1rem;overflow:hidden;height:288px;cursor:pointer}
+.photo-card img{width:100%;height:100%;object-fit:cover;transition:transform 0.7s ease}
+.photo-card:hover img{transform:scale(1.1)}
+.photo-card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.9),rgba(0,0,0,0.2) 50%,transparent)}
+.photo-card-label{position:absolute;bottom:0;left:0;right:0;padding:24px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.05);backdrop-filter:blur(8px)}
+.photo-card-label span{color:#fff;font-size:18px;font-weight:500}
+.photo-card-label svg{width:20px;height:20px;color:var(--accent)}
+
+/* ─── Area / Stats Dark Section ─── */
+.area-section{background:var(--brand-dark);padding:96px 0;position:relative;overflow:hidden}
+.area-section::before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);background-size:40px 40px;pointer-events:none}
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;position:relative;z-index:1}
+.area-map{height:300px;width:100%;opacity:0.4;color:var(--gray-700)}
+.area-stats{display:grid;grid-template-columns:1fr 1fr;gap:32px;border-top:1px solid var(--gray-800);padding-top:32px;margin-top:40px}
+.area-stats .stat-val{font-family:'Space Grotesk',sans-serif;font-size:40px;font-weight:600;color:#fff;margin-bottom:8px}
+.area-stats .stat-label{font-size:14px;color:var(--gray-500)}
+
+/* ─── Feature Cards ─── */
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.feature-card{background:var(--gray-50);padding:32px;border-radius:1rem;border:1px solid var(--gray-100);transition:border-color 0.2s}
+.feature-card:hover{border-color:rgba(var(--accent-rgb),0.3)}
+.feature-icon{width:48px;height:48px;background:var(--brand-dark);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+.feature-icon svg{width:24px;height:24px;color:var(--accent)}
+.feature-card h3{font-size:20px;font-weight:600;color:var(--gray-900);margin-bottom:12px;font-family:'Inter',sans-serif}
+.feature-card p{font-size:16px;color:var(--gray-500);line-height:1.625;margin-bottom:24px}
+.learn-more{font-size:14px;font-weight:500;color:var(--accent);text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:gap 0.2s}
+.learn-more:hover{gap:12px}
+.learn-more svg{width:16px;height:16px}
+
+/* ─── About Dark Section ─── */
+.about-section{background:var(--brand-dark);padding:96px 0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about-photo-wrap{position:relative}
+.about-photo{border-radius:1.5rem;overflow:hidden;height:500px}
+.about-photo img{width:100%;height:100%;object-fit:cover}
+.about-overlay-card{position:absolute;bottom:32px;right:32px;background:var(--accent);padding:32px;border-radius:1rem;max-width:240px;box-shadow:0 25px 50px rgba(0,0,0,0.4)}
+.about-overlay-card svg{width:40px;height:40px;color:var(--accent-text);margin-bottom:16px}
+.about-overlay-card .overlay-val{font-family:'Space Grotesk',sans-serif;font-size:36px;font-weight:600;color:var(--accent-text);margin-bottom:4px}
+.about-overlay-card .overlay-label{font-size:14px;font-weight:500;color:var(--accent-text);opacity:0.8}
+.about-text p{font-size:16px;color:var(--gray-400);line-height:1.625;margin-bottom:24px}
+.about-bottom-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;border-top:1px solid var(--gray-800);padding-top:32px;margin-top:40px}
+.about-bottom-stats .stat-val{font-family:'Space Grotesk',sans-serif;font-size:30px;font-weight:600;color:#fff;margin-bottom:8px}
+.about-bottom-stats .stat-label{font-size:12px;color:var(--gray-500);text-transform:uppercase;letter-spacing:0.05em}
+
+/* ─── FAQ ─── */
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.faq-items{display:flex;flex-direction:column;gap:16px}
+.faq-item{background:var(--gray-50);border-radius:12px;border:1px solid transparent;cursor:pointer;transition:all 0.2s;overflow:hidden}
+.faq-item:hover{border-color:var(--gray-200)}
+.faq-item[open]{background:#fff;box-shadow:0 20px 40px -12px rgba(0,0,0,0.06);border-color:var(--gray-200)}
+.faq-item summary{padding:16px;display:flex;justify-content:space-between;align-items:center;font-size:16px;font-weight:500;color:var(--gray-900);list-style:none;user-select:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-chevron{transition:transform 0.2s}
+.faq-chevron svg{width:20px;height:20px;color:var(--gray-400)}
+.faq-item[open] .faq-chevron{transform:rotate(180deg)}
+.faq-item p{padding:0 16px 16px;font-size:16px;color:var(--gray-500);line-height:1.625}
+.faq-photo{border-radius:1.5rem;overflow:hidden;position:relative}
+.faq-photo img{width:100%;height:100%;object-fit:cover;min-height:500px}
+.faq-photo-gradient{position:absolute;inset:0;background:linear-gradient(to top,rgba(var(--brand-dark-rgb),0.6),transparent 50%)}
+
+/* ─── Testimonials Dark ─── */
+.testimonials-section{background:var(--brand-dark);padding:96px 0}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.testimonial-card{background:var(--brand-mid);padding:32px;border-radius:1rem;border:1px solid rgba(255,255,255,0.05);display:flex;flex-direction:column;justify-content:space-between}
+.testimonial-card .star-row{display:flex;gap:4px;margin-bottom:20px}
+.testimonial-card .star-row svg{width:16px;height:16px;color:#fbbf24}
+.testimonial-card .review-text{font-size:16px;color:rgba(255,255,255,0.7);line-height:1.625;font-style:italic;margin-bottom:24px;flex:1}
+.review-author{border-top:1px solid rgba(255,255,255,0.06);padding-top:20px}
+.review-author strong{display:block;font-size:14px;font-weight:600;color:#fff;margin-bottom:2px}
+.review-author span{font-size:12px;color:var(--gray-500)}
+
+/* ─── Projects / Portfolio ─── */
+.projects-section{background:var(--gray-50);padding:96px 0}
+.projects-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+.project-card{background:#fff;border-radius:1.5rem;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,0.04);transition:box-shadow 0.3s}
+.project-card:hover{box-shadow:0 20px 40px -12px rgba(0,0,0,0.1)}
+.project-card img{width:100%;height:256px;object-fit:cover}
+.project-card-body{padding:32px}
+.project-card-body .tag{display:inline-block;font-size:12px;font-weight:500;color:var(--accent);background:rgba(var(--accent-rgb),0.1);padding:4px 12px;border-radius:100px;margin-bottom:16px;text-transform:uppercase;letter-spacing:0.05em}
+.project-card-body h3{font-size:20px;font-weight:600;color:var(--gray-900);margin-bottom:12px;font-family:'Inter',sans-serif}
+.project-card-body p{font-size:16px;color:var(--gray-500);line-height:1.625;margin-bottom:20px}
+
+/* ─── Contact Form ─── */
+.contact-form-section{padding:96px 0;background:#fff}
+.contact-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.contact-form{display:flex;flex-direction:column;gap:20px}
+.contact-form label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500;color:var(--gray-700)}
+.contact-form input,.contact-form textarea{padding:14px 16px;border:1px solid var(--gray-200);border-radius:12px;font-size:15px;font-family:'Inter',sans-serif;color:var(--gray-900);transition:border-color 0.2s;background:var(--gray-50);outline:none}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--accent);background:#fff}
+.contact-form textarea{min-height:120px;resize:vertical}
+.contact-info-card{background:var(--brand-dark);padding:48px;border-radius:1.5rem;color:#fff}
+.contact-info-card h3{font-size:24px;font-weight:600;margin-bottom:8px;font-family:'Space Grotesk',sans-serif}
+.contact-info-card>p{font-size:15px;color:var(--gray-400);line-height:1.625;margin-bottom:32px}
+.contact-info-item{display:flex;align-items:flex-start;gap:16px;margin-bottom:24px}
+.contact-info-item svg{width:24px;height:24px;color:var(--accent);flex-shrink:0;margin-top:2px}
+.contact-info-item div{display:flex;flex-direction:column;gap:2px}
+.contact-info-item .ci-label{font-size:12px;font-weight:500;color:var(--gray-500);text-transform:uppercase;letter-spacing:0.05em}
+.contact-info-item .ci-value{font-size:15px;color:#fff;font-weight:500}
+.contact-info-item a{color:#fff;text-decoration:none;transition:color 0.2s}
+.contact-info-item a:hover{color:var(--accent)}
+
+/* ─── Bottom CTA ─── */
+.bottom-cta{padding:96px 0;border-bottom:1px solid var(--gray-200)}
+.bottom-cta-inner{display:flex;justify-content:space-between;align-items:center;gap:48px}
+.bottom-cta h2{font-size:clamp(28px,4vw,48px);color:var(--gray-900);margin-bottom:16px}
+.bottom-cta p{font-size:16px;color:var(--gray-500);max-width:480px;line-height:1.625}
+
+/* ─── Footer ─── */
+.footer{background:var(--brand-dark);padding:80px 0 40px;border-top:1px solid var(--gray-800)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:32px}
+.footer-brand{display:flex;align-items:center;gap:8px;margin-bottom:24px}
+.footer-brand img{height:48px;width:auto}
+.footer-brand span{font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;color:#fff;letter-spacing:-0.025em}
+.footer-desc{font-size:14px;color:var(--gray-500);line-height:1.625;max-width:300px;margin-bottom:32px}
+.footer-social{display:flex;gap:12px}
+.footer-social a{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.05);display:flex;align-items:center;justify-content:center;color:var(--gray-400);transition:all 0.2s;text-decoration:none}
+.footer-social a:hover{background:var(--accent);color:var(--accent-text)}
+.footer-social a svg{width:16px;height:16px}
+.footer h4{font-size:14px;font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:24px}
+.footer ul{list-style:none;display:flex;flex-direction:column;gap:16px}
+.footer ul a{color:var(--gray-500);text-decoration:none;font-size:14px;font-weight:500;transition:color 0.2s}
+.footer ul a:hover{color:var(--accent)}
+.footer-contact-item{display:flex;align-items:center;gap:12px}
+.footer-contact-item svg{width:20px;height:20px;color:var(--accent);flex-shrink:0}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--gray-500)}
+.footer-bottom a{color:var(--gray-500);text-decoration:none;transition:color 0.2s}
+.footer-bottom a:hover{color:var(--accent)}
+
+/* ─── Mobile Sticky CTA ─── */
+.mobile-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:200;background:var(--accent);padding:16px 24px;text-align:center}
+.mobile-cta a{color:var(--accent-text);text-decoration:none;font-size:16px;font-weight:600;font-family:'Inter',sans-serif;display:flex;align-items:center;justify-content:center;gap:10px}
+.mobile-cta a svg{width:20px;height:20px}
+
+/* ═══ Animations ═══ */
+[data-reveal]{opacity:0;transform:translateY(30px);filter:blur(8px);transition:all 0.8s cubic-bezier(0.16,1,0.3,1)}
+[data-reveal].visible{opacity:1;transform:none;filter:blur(0)}
+[data-reveal].visible{transition-delay:var(--delay,0s)}
+.photo-grid.visible .photo-card,
+.feature-grid.visible .feature-card,
+.testimonials-grid.visible .testimonial-card,
+.projects-grid.visible .project-card{opacity:1;transform:none;filter:blur(0)}
+.photo-card,.feature-card,.testimonial-card,.project-card{opacity:0;transform:translateY(20px);filter:blur(6px);transition:opacity 0.6s cubic-bezier(0.16,1,0.3,1),transform 0.6s cubic-bezier(0.16,1,0.3,1),filter 0.6s cubic-bezier(0.16,1,0.3,1),box-shadow 0.3s,border-color 0.3s}
+.photo-grid.visible .photo-card:nth-child(1),.feature-grid.visible .feature-card:nth-child(1){transition-delay:0.05s}
+.photo-grid.visible .photo-card:nth-child(2),.feature-grid.visible .feature-card:nth-child(2){transition-delay:0.12s}
+.photo-grid.visible .photo-card:nth-child(3),.feature-grid.visible .feature-card:nth-child(3){transition-delay:0.19s}
+.photo-grid.visible .photo-card:nth-child(4),.feature-grid.visible .feature-card:nth-child(4){transition-delay:0.26s}
+.photo-grid.visible .photo-card:nth-child(5){transition-delay:0.33s}
+.photo-grid.visible .photo-card:nth-child(6){transition-delay:0.40s}
+.testimonials-grid.visible .testimonial-card:nth-child(1){transition-delay:0.05s}
+.testimonials-grid.visible .testimonial-card:nth-child(2){transition-delay:0.15s}
+.testimonials-grid.visible .testimonial-card:nth-child(3){transition-delay:0.25s}
+.projects-grid.visible .project-card:nth-child(1){transition-delay:0.05s}
+.projects-grid.visible .project-card:nth-child(2){transition-delay:0.15s}
+
+/* ═══ Responsive ═══ */
+@media(max-width:1024px){
+  .hero-grid,.area-grid,.about-grid,.faq-grid,.bottom-cta-inner,.contact-form-grid{grid-template-columns:1fr}
+  .photo-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .projects-grid{grid-template-columns:1fr}
+  .hero-photo{height:400px}
+  .about-photo{height:360px}
+  .bottom-cta-inner{text-align:center}
+  .bottom-cta-inner .btn{margin:0 auto}
+}
+@media(max-width:768px){
+  .top-bar{display:none}
+  .nav-links{display:none}
+  .hero{padding:60px 0 80px}
+  .hero-grid{gap:40px}
+  .hero-text h1{font-size:32px}
+  .hero-social-proof{grid-template-columns:1fr;gap:24px}
+  .hero-photo{height:320px}
+  .photo-grid{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .testimonials-grid{grid-template-columns:1fr}
+  .about-bottom-stats{grid-template-columns:1fr;gap:24px}
+  .about-photo{height:280px}
+  .faq-photo{display:none}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;gap:12px;text-align:center}
+  .area-grid{gap:40px}
+  .area-stats{grid-template-columns:1fr 1fr}
+  section{padding:64px 0}
+  .area-section,.about-section,.testimonials-section,.projects-section,.contact-form-section{padding:64px 0}
+  .mobile-cta{display:block}
+  body{padding-bottom:72px}
+}
+</style>
+</head>
+<body>
+
+<!-- ─── Top Bar ─── -->
+<div class="top-bar">
+  <div class="container">
+    <div class="top-bar-social">
+      <a href="https://www.google.com/maps?q=EDMAR+Corporation+Chicago+IL" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" stroke-width="1.5"></i></a>
+      <a href="https://www.yelp.com/biz/edmar-corporation-chicago" target="_blank" rel="noopener noreferrer"><i data-lucide="star" stroke-width="1.5"></i></a>
+    </div>
+    <div class="top-bar-right">
+      <span><i data-lucide="phone" stroke-width="1.5"></i> (847) 724-5600</span>
+      <span><i data-lucide="clock" stroke-width="1.5"></i> Mon&ndash;Fri 7:30am&ndash;5pm</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── Navigation ─── -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <img src="https://masonrytuckpointing.com/wp-content/uploads/2020/12/EDMAR-Corporation-Masonry-logo-2020.png" alt="EDMAR Corporation">
+    </a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="tel:8477245600" class="btn btn-accent btn-sm">Get a Quote</a>
+  </div>
+</nav>
+
+<!-- ─── Hero ─── -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-text" data-reveal style="--delay:0s">
+        <h1 class="heading">Chicagoland's Masonry Experts Since 1985</h1>
+        <p>Tuckpointing, chimney repair, lintel replacement, and structural masonry &mdash; done right, by crews who've worked these streets for four decades.</p>
+        <div class="hero-buttons">
+          <a href="tel:8477245600" class="btn btn-accent">(847) 724-5600 <span class="btn-icon-circle"><i data-lucide="phone" stroke-width="2"></i></span></a>
+          <a href="#services" class="btn btn-ghost">Explore Our Services</a>
+        </div>
+        <div class="hero-social-proof">
+          <div class="mini-testimonial">
+            <div class="stars">
+              <i data-lucide="star" stroke-width="1.5"></i>
+              <i data-lucide="star" stroke-width="1.5"></i>
+              <i data-lucide="star" stroke-width="1.5"></i>
+              <i data-lucide="star" stroke-width="1.5"></i>
+              <i data-lucide="star" stroke-width="1.5"></i>
+            </div>
+            <p class="quote">&ldquo;Edmar did a great job repointing the stonework on the front of our house. They were very communicative and did a great job.&rdquo;</p>
+            <h4>&ndash; Brooke L.</h4>
+          </div>
+          <div class="mini-testimonial">
+            <div class="stars">
+              <i data-lucide="star" stroke-width="1.5"></i>
+              <i data-lucide="star" stroke-width="1.5"></i>
+              <i data-lucide="star" stroke-width="1.5"></i>
+              <i data-lucide="star" stroke-width="1.5"></i>
+              <i data-lucide="star" stroke-width="1.5"></i>
+            </div>
+            <p class="quote">&ldquo;They rebuilt my parapet wall quickly for a reasonable price! The wall looks great. I'm very satisfied with their work and customer service!!&rdquo;</p>
+            <h4>&ndash; Montana C.</h4>
+          </div>
+        </div>
+      </div>
+      <div class="hero-photo-wrap" data-reveal style="--delay:0.2s">
+        <div class="hero-photo-shadow"></div>
+        <div class="hero-photo">
+          <img src="https://images.squarespace-cdn.com/content/v1/582a8590be65945f3871f097/5fce4072-6216-40f7-8883-de0f3871f0fe/Commons+and+Face+Brick.jpg" alt="Chicago brick building facade">
+          <div class="hero-photo-gradient"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Services: Photo Cards ─── -->
+<section style="padding:96px 0" id="services">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:64px" data-reveal>
+      <div>
+        <div class="sec-label"><span class="dash"></span><span>Services</span></div>
+        <h2 class="heading sec-title sec-title-dark">Full-Service Masonry Solutions</h2>
+      </div>
+      <p class="sec-desc">From tuckpointing mortar joints to rebuilding parapet walls, our crews handle every aspect of structural and cosmetic masonry across Chicagoland.</p>
+    </div>
+    <div class="photo-grid">
+      <div class="photo-card">
+        <img src="https://www.bhg.com/thmb/pn7vtFMTjmxBJ8hrlWZ6dquL4cc=/4000x0/filters:no_upscale():strip_icc()/What-is-Tuckpointing-184609922-b211a2ec13804edd98386a6375635338.jpg" alt="Tuckpointing & Repointing">
+        <div class="photo-card-overlay"></div>
+        <div class="photo-card-label">
+          <span>Tuckpointing &amp; Repointing</span>
+          <i data-lucide="arrow-up-right" stroke-width="1.5"></i>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="https://fullservicechimney.com/wp-content/uploads/2020/09/Brick-Masonry-vs-Prefab-Chimney-Rebuilds.jpg" alt="Chimney Repair & Rebuild">
+        <div class="photo-card-overlay"></div>
+        <div class="photo-card-label">
+          <span>Chimney Repair &amp; Rebuild</span>
+          <i data-lucide="arrow-up-right" stroke-width="1.5"></i>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="https://images.squarespace-cdn.com/content/v1/64950a69703d950f53a2ab1d/5239fdb3-564e-4dde-9083-e1698e2c2fc7/Krisbud_Construction_Masonry_Tuckpointing_Chicago_Lintel_Replacement_Cost.jpeg" alt="Lintel Replacement">
+        <div class="photo-card-overlay"></div>
+        <div class="photo-card-label">
+          <span>Lintel Replacement</span>
+          <i data-lucide="arrow-up-right" stroke-width="1.5"></i>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="https://static.vecteezy.com/system/resources/previews/070/048/955/large_2x/close-up-of-an-old-red-brick-wall-with-visible-weathering-cracks-and-irregular-mortar-showcasing-a-rustic-and-vintage-architectural-texture-perfect-for-backgrounds-and-design-concepts-photo.jpg" alt="Brick Repair & Restoration">
+        <div class="photo-card-overlay"></div>
+        <div class="photo-card-label">
+          <span>Brick Repair &amp; Restoration</span>
+          <i data-lucide="arrow-up-right" stroke-width="1.5"></i>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="https://masonrytuckpointing.com/wp-content/uploads/2019/01/2-story-Chicago-porch-building-by-EDMAR-Corporation.jpg" alt="Porch Rebuilding">
+        <div class="photo-card-overlay"></div>
+        <div class="photo-card-label">
+          <span>Porch Rebuilding</span>
+          <i data-lucide="arrow-up-right" stroke-width="1.5"></i>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="https://www.customconcrete.biz/wp-content/uploads/2020/03/CCC_concretesteps4-1067x675.jpg" alt="Concrete Stairs & Sidewalks">
+        <div class="photo-card-overlay"></div>
+        <div class="photo-card-label">
+          <span>Concrete Stairs &amp; Sidewalks</span>
+          <i data-lucide="arrow-up-right" stroke-width="1.5"></i>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:48px" data-reveal>
+      <a href="#contact" class="btn btn-accent btn-sm">All Services <i data-lucide="arrow-right" stroke-width="2"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Service Areas: Dark Stats ─── -->
+<section class="area-section" id="areas">
+  <div class="container">
+    <div class="area-grid">
+      <div data-reveal>
+        <svg viewBox="0 0 400 250" class="area-map" fill="currentColor">
+          <defs><pattern id="dotP" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="currentColor"/></pattern></defs>
+          <path d="M20,50 Q50,20 100,30 T180,60 T250,40 T350,60 L380,150 Q300,200 200,180 T50,150 Z" fill="url(#dotP)"/>
+          <circle cx="280" cy="100" r="5" fill="var(--accent)" style="animation:ping 2s cubic-bezier(0,0,0.2,1) infinite"/>
+          <circle cx="280" cy="100" r="4" fill="var(--accent)"/>
+        </svg>
+        <style>@keyframes ping{75%,100%{transform:scale(2);opacity:0}}</style>
+      </div>
+      <div data-reveal style="--delay:0.15s">
+        <div class="sec-label"><span class="dash"></span><span>Area</span></div>
+        <h2 class="heading sec-title sec-title-light">Serving All of Chicagoland</h2>
+        <p style="color:var(--gray-400);margin-top:24px;line-height:1.625">Based in Chicago, we serve property owners across the city and suburbs &mdash; from Rogers Park to Beverly, Evanston to Oak Park, and everywhere in between.</p>
+        <div class="area-stats">
+          <div>
+            <div class="stat-val heading">40+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div>
+            <div class="stat-val heading">84+</div>
+            <div class="stat-label">Google Reviews</div>
+          </div>
+          <div>
+            <div class="stat-val heading">4.6&#9733;</div>
+            <div class="stat-label">Average Rating</div>
+          </div>
+          <div>
+            <div class="stat-val heading">50+</div>
+            <div class="stat-label">Neighborhoods Served</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Why Us: Feature Cards ─── -->
+<section style="padding:96px 0" id="why">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:64px" data-reveal>
+      <div>
+        <div class="sec-label"><span class="dash"></span><span>Why Us?</span></div>
+        <h2 class="heading sec-title sec-title-dark">The EDMAR Difference</h2>
+      </div>
+      <p class="sec-desc">Owner-operated, code-compliant, and built on 40 years of masonry craftsmanship.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><i data-lucide="shield-check" stroke-width="1.5"></i></div>
+        <h3>40 Years of Masonry Expertise</h3>
+        <p>Since 1985, EDMAR has been the name Chicagoland property owners trust for structural masonry work. Four decades of experience means we've seen &mdash; and solved &mdash; every brick, mortar, and lintel problem the lakefront climate throws at a building.</p>
+        <a href="#contact" class="learn-more">Learn more <i data-lucide="arrow-right" stroke-width="2"></i></a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i data-lucide="building" stroke-width="1.5"></i></div>
+        <h3>Code Violation Specialists</h3>
+        <p>Received a city building code violation? We resolve masonry-related violations efficiently &mdash; from parapet walls to lintels to porch structures &mdash; so you can pass inspection and avoid fines.</p>
+        <a href="#contact" class="learn-more">Learn more <i data-lucide="arrow-right" stroke-width="2"></i></a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i data-lucide="users" stroke-width="1.5"></i></div>
+        <h3>Owner-Operated</h3>
+        <p>Ed personally oversees every project from estimate to final cleanup. You work directly with the owner, not a salesperson. That's why our reviews consistently mention the same name.</p>
+        <a href="#contact" class="learn-more">Learn more <i data-lucide="arrow-right" stroke-width="2"></i></a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i data-lucide="thermometer-sun" stroke-width="1.5"></i></div>
+        <h3>Chicago Weather Experts</h3>
+        <p>Freeze-thaw cycles, lake-effect moisture, and salt exposure destroy mortar faster here than anywhere. We use the right mix ratios and techniques for Chicagoland's specific climate conditions.</p>
+        <a href="#contact" class="learn-more">Learn more <i data-lucide="arrow-right" stroke-width="2"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── About: Dark with Photo ─── -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-photo-wrap" data-reveal>
+        <div class="about-photo">
+          <img src="https://masonrytuckpointing.com/wp-content/uploads/2019/01/Chicago-porch-architectural-drawings-blueprints-and-rebuilding-by-EDMAR-Corporation.jpg" alt="EDMAR Corporation project">
+        </div>
+        <div class="about-overlay-card">
+          <i data-lucide="award" stroke-width="1.5"></i>
+          <div class="overlay-val heading">Since '85</div>
+          <div class="overlay-label">Serving Chicagoland</div>
+        </div>
+      </div>
+      <div class="about-text" data-reveal style="--delay:0.15s">
+        <div class="sec-label"><span class="dash"></span><span>About Us</span></div>
+        <h2 class="heading sec-title sec-title-light" style="margin-bottom:24px">Masonry Built on Trust</h2>
+        <p>Ed founded EDMAR Corporation in 1985 with a straightforward philosophy: show up on time, do honest work, and leave the property cleaner than you found it. Forty years later, that approach hasn't changed &mdash; and it's why our reviews read the way they do.</p>
+        <p>We specialize in the structural masonry work that keeps Chicagoland buildings standing: tuckpointing, chimney rebuilds, lintel replacements, parapet wall repairs, porch reconstruction, and concrete stairs. Every project is personally overseen by Ed &mdash; no subcontractors, no middlemen.</p>
+        <a href="#contact" class="learn-more" style="margin-bottom:0">Learn more <i data-lucide="arrow-right" stroke-width="2"></i></a>
+        <div class="about-bottom-stats">
+          <div>
+            <div class="stat-val heading">40+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div>
+            <div class="stat-val heading">4.6&#9733;</div>
+            <div class="stat-label">Google Rating</div>
+          </div>
+          <div>
+            <div class="stat-val heading">84+</div>
+            <div class="stat-label">Reviews</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FAQ ─── -->
+<section style="padding:96px 0" id="faq">
+  <div class="container">
+    <div class="faq-grid">
+      <div>
+        <div class="sec-label" data-reveal><span class="dash"></span><span>FAQ</span></div>
+        <h2 class="heading sec-title sec-title-dark" style="margin-bottom:40px" data-reveal>Frequently Asked Questions</h2>
+        <div class="faq-items" data-reveal style="--delay:0.1s">
+          <details class="faq-item">
+            <summary>What is tuckpointing and when does my building need it? <span class="faq-chevron"><i data-lucide="chevron-down" stroke-width="1.5"></i></span></summary>
+            <p>Tuckpointing is the process of removing deteriorated mortar from brick joints and replacing it with fresh mortar. Most Chicago brick buildings need tuckpointing every 25&ndash;30 years, but freeze-thaw cycles, water exposure, and age can accelerate deterioration. Signs include crumbling mortar, gaps between bricks, or water infiltration through walls.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How long does a tuckpointing project take? <span class="faq-chevron"><i data-lucide="chevron-down" stroke-width="1.5"></i></span></summary>
+            <p>It depends on the scope. A single wall on a residential home might take 2&ndash;3 days. A full multi-story building can take 1&ndash;2 weeks. We provide a timeline estimate during your free on-site assessment.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do you handle Chicago building code violations? <span class="faq-chevron"><i data-lucide="chevron-down" stroke-width="1.5"></i></span></summary>
+            <p>Yes. We regularly resolve masonry-related code violations including parapet wall deficiencies, deteriorated lintels, and porch structural issues. We work with the inspection process to get your building back into compliance efficiently.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What areas of Chicagoland do you serve? <span class="faq-chevron"><i data-lucide="chevron-down" stroke-width="1.5"></i></span></summary>
+            <p>We serve all of Chicago proper &mdash; from Rogers Park to Beverly &mdash; plus the North Shore suburbs (Evanston, Skokie, Wilmette, Winnetka, Northbrook), Northwest suburbs (Park Ridge, Des Plaines, Norridge), and West/Southwest suburbs (Oak Park, Berwyn, Cicero, Riverside).</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can you match my existing brick and mortar color? <span class="faq-chevron"><i data-lucide="chevron-down" stroke-width="1.5"></i></span></summary>
+            <p>Absolutely. Color matching is critical for a quality repair. We carry a range of mortar colors and can custom-mix to match your building's existing joints. For brick replacement, we source matching brick or use reclaimed brick when available.</p>
+          </details>
+        </div>
+        <div style="margin-top:40px" data-reveal>
+          <a href="tel:8477245600" class="btn btn-accent btn-sm">Ask Us Anything <i data-lucide="message-circle" stroke-width="2"></i></a>
+        </div>
+      </div>
+      <div class="faq-photo" data-reveal style="--delay:0.2s">
+        <img src="https://archi.capital/im/blog/uzor/title.jpg" alt="Ornamental brickwork detail">
+        <div class="faq-photo-gradient"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Testimonials ─── -->
+<section class="testimonials-section" id="reviews">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:16px" data-reveal>
+      <div>
+        <div class="sec-label"><span class="dash"></span><span>Testimonials</span></div>
+        <h2 class="heading sec-title sec-title-light">What Chicago Is Saying</h2>
+      </div>
+      <p class="sec-desc" style="color:var(--gray-400)">Real reviews from property owners who trusted us with their buildings.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="star-row">
+          <i data-lucide="star" stroke-width="1.5"></i>
+          <i data-lucide="star" stroke-width="1.5"></i>
+          <i data-lucide="star" stroke-width="1.5"></i>
+          <i data-lucide="star" stroke-width="1.5"></i>
+          <i data-lucide="star" stroke-width="1.5"></i>
+        </div>
+        <p class="review-text">&ldquo;By far the most professional and highly skilled company I've worked with. I had a chimney taken down and rebuilt from the roof line up. The crew skillfully put up scaffolding and took down a the damaged chimney and built a new chimney in the same day. My neighbors didn't even know they were there.&rdquo;</p>
+        <div class="review-author">
+          <div><strong>&ndash; A G.</strong><span>Google Review</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="star-row">
+          <i data-lucide="star" stroke-width="1.5"></i>
+          <i data-lucide="star" stroke-width="1.5"></i>
+          <i data-lucide="star" stroke-width="1.5"></i>
+          <i data-lucide="star" stroke-width="1.5"></i>
+          <i data-lucide="star" stroke-width="1.5"></i>
+        </div>
+        <p class="review-text">&ldquo;Without question the best experience I have ever had with any contractor, Ed is direct and honest; no surprises. Ed pointed our word for word what the inspectors had seen. He took the time to explain to me exactly why one lintel would need to be replace and not another. The guys work like a well-oiled machine, the work fast and the building looks brand new.&rdquo;</p>
+        <div class="review-author">
+          <div><strong>&ndash; David D.</strong><span>Yelp Review</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="star-row">
+          <i data-lucide="star" stroke-width="1.5"></i>
+          <i data-lucide="star" stroke-width="1.5"></i>
+          <i data-lucide="star" stroke-width="1.5"></i>
+          <i data-lucide="star" stroke-width="1.5"></i>
+          <i data-lucide="star" stroke-width="1.5"></i>
+        </div>
+        <p class="review-text">&ldquo;We hired Edmar in April of this year to do some spot tuck pointing on the front of our condo building. They were fantastic. Good work, clear communication, quick turnaround, and fairly priced. Zero complaints.&rdquo;</p>
+        <div class="review-author">
+          <div><strong>&ndash; Nathan B.</strong><span>Google Review</span></div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:48px" data-reveal>
+      <a href="#contact" class="btn btn-accent btn-sm">View All Reviews <i data-lucide="arrow-right" stroke-width="2"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Projects / Portfolio ─── -->
+<section class="projects-section" id="projects">
+  <div class="container">
+    <div data-reveal>
+      <div class="sec-label"><span class="dash"></span><span>Projects</span></div>
+      <h2 class="heading sec-title sec-title-dark" style="margin-bottom:0">Recent Work</h2>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="https://facadesplus.com/wp-content/uploads/Shildan_Chicago_777Dearborn_02.jpg" alt="Full-Building Repointing">
+        <div class="project-card-body">
+          <span class="tag">Tuckpointing</span>
+          <h3>Full-Building Repointing</h3>
+          <p>Complete tuckpointing of a multi-unit residential building on Chicago's North Side &mdash; removing deteriorated mortar and repointing every joint to restore the facade's structural integrity and weather resistance.</p>
+          <a href="#contact" class="learn-more">Read More <i data-lucide="arrow-right" stroke-width="2"></i></a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://priddychimney.com/wp-content/uploads/2024/07/IMG-20240711-WA0001-1024x576.jpg" alt="Chimney Rebuild from Roofline">
+        <div class="project-card-body">
+          <span class="tag">Chimney</span>
+          <h3>Chimney Rebuild from Roofline</h3>
+          <p>Full chimney teardown and rebuild from the roofline up on a tight-lot residential property. Scaffolding, demolition, and reconstruction completed in a single day with zero disruption to neighbors.</p>
+          <a href="#contact" class="learn-more">Read More <i data-lucide="arrow-right" stroke-width="2"></i></a>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:48px" data-reveal>
+      <a href="#contact" class="btn btn-accent btn-sm">View All Projects <i data-lucide="arrow-right" stroke-width="2"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Contact Form ─── -->
+<section class="contact-form-section" id="contact">
+  <div class="container">
+    <div style="margin-bottom:64px" data-reveal>
+      <div class="sec-label"><span class="dash"></span><span>Contact</span></div>
+      <h2 class="heading sec-title sec-title-dark">Get a Free Quote</h2>
+    </div>
+    <div class="contact-form-grid">
+      <form class="contact-form" action="mailto:info@masonrytuckpointing.com" method="POST" enctype="text/plain" data-reveal>
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your full name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Phone
+          <input type="tel" name="phone" placeholder="(312) 555-0100">
+        </label>
+        <label>
+          Address
+          <input type="text" name="address" placeholder="Property address for estimate">
+        </label>
+        <label>
+          Message
+          <textarea name="message" placeholder="Tell us about your project..."></textarea>
+        </label>
+        <button type="submit" class="btn btn-accent" style="align-self:flex-start">Send Request <i data-lucide="send" stroke-width="2"></i></button>
+      </form>
+      <div class="contact-info-card" data-reveal style="--delay:0.15s">
+        <h3>Get In Touch</h3>
+        <p>Call us for a free on-site assessment. We'll walk your property, identify every issue, and give you an honest estimate.</p>
+        <div class="contact-info-item">
+          <i data-lucide="phone" stroke-width="1.5"></i>
+          <div>
+            <span class="ci-label">Phone</span>
+            <a href="tel:8477245600" class="ci-value">(847) 724-5600</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <i data-lucide="mail" stroke-width="1.5"></i>
+          <div>
+            <span class="ci-label">Email</span>
+            <a href="mailto:info@masonrytuckpointing.com" class="ci-value">info@masonrytuckpointing.com</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <i data-lucide="map-pin" stroke-width="1.5"></i>
+          <div>
+            <span class="ci-label">Location</span>
+            <span class="ci-value">Chicago, IL</span>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <i data-lucide="clock" stroke-width="1.5"></i>
+          <div>
+            <span class="ci-label">Hours</span>
+            <span class="ci-value">Mon&ndash;Fri 7:30am&ndash;5pm</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Bottom CTA ─── -->
+<section class="bottom-cta">
+  <div class="container">
+    <div class="bottom-cta-inner">
+      <div data-reveal>
+        <h2 class="heading">Need Masonry Work?</h2>
+        <p>Call us for a free on-site assessment. We'll walk your property, identify every issue, and give you an honest estimate &mdash; no surprises.</p>
+      </div>
+      <a href="tel:8477245600" class="btn btn-accent" data-reveal style="--delay:0.1s;white-space:nowrap;font-size:16px;padding:16px 40px">(847) 724-5600 <span class="btn-icon-circle"><i data-lucide="phone" stroke-width="2"></i></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Footer ─── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="https://masonrytuckpointing.com/wp-content/uploads/2020/12/EDMAR-Corporation-Masonry-logo-2020.png" alt="EDMAR Corporation">
+        </div>
+        <p class="footer-desc">Chicagoland's trusted masonry contractor since 1985. Tuckpointing, chimney repair, lintel replacement, and structural masonry &mdash; done right.</p>
+        <div class="footer-social">
+          <a href="https://www.google.com/maps?q=EDMAR+Corporation+Chicago+IL" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" stroke-width="1.5"></i></a>
+          <a href="https://www.yelp.com/biz/edmar-corporation-chicago" target="_blank" rel="noopener noreferrer"><i data-lucide="star" stroke-width="1.5"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Tuckpointing &amp; Repointing</a></li>
+          <li><a href="#services">Chimney Repair &amp; Rebuild</a></li>
+          <li><a href="#services">Lintel Replacement</a></li>
+          <li><a href="#services">Brick Repair &amp; Restoration</a></li>
+          <li><a href="#services">Porch Rebuilding</a></li>
+          <li><a href="#services">Concrete Stairs &amp; Sidewalks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#reviews">Testimonials</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:8477245600" class="footer-contact-item"><i data-lucide="phone" stroke-width="1.5"></i> (847) 724-5600</a></li>
+          <li><a href="#contact" class="footer-contact-item"><i data-lucide="map-pin" stroke-width="1.5"></i> Chicago, IL</a></li>
+          <li><a href="mailto:info@masonrytuckpointing.com" class="footer-contact-item"><i data-lucide="mail" stroke-width="1.5"></i> info@masonrytuckpointing.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 EDMAR Corporation. All rights reserved.</p>
+      <div style="display:flex;gap:24px">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ─── Mobile Sticky CTA ─── -->
+<div class="mobile-cta">
+  <a href="tel:8477245600"><i data-lucide="phone" stroke-width="2"></i> Call (847) 724-5600</a>
+</div>
+
+<script>
+(function(){
+  lucide.createIcons();
+  // Gold fill for stars — targets svg not i
+  document.querySelectorAll('.star-row svg, .stars svg').forEach(function(s){s.style.fill='currentColor';s.style.stroke='currentColor'});
+  // Scroll reveal
+  var els=document.querySelectorAll('[data-reveal]');
+  var grids=document.querySelectorAll('.photo-grid,.feature-grid,.testimonials-grid,.projects-grid');
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}
+    });
+  },{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(el){io.observe(el)});
+  grids.forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
